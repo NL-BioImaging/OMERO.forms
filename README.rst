@@ -10,6 +10,19 @@ OMERO.forms is an extension to OMERO.web to enhance metadata input and provide p
 The design of the forms themselves is based on `IETF JSON Schema Internet Draft Version 4 <http://json-schema.org/documentation.html>`_. A demonstration environment with a number of examples that could be used in OMERO.forms is available, `react-jsonschema-form <https://mozilla-services.github.io/react-jsonschema-form/>`_.
 
 
+How to cite
+===========
+
+If you use OMERO.forms, please cite the original paper:
+
+    Russell, D. P. W., & Sorger, P. K. (2017). Maintaining the provenance of microscopy metadata using OMERO.forms software. *bioRxiv*. https://doi.org/10.1101/109199
+
+For the NL-BIOMERO additions to OMERO.forms, please also cite the BIOMERO 2.0 paper:
+
+    Luik, T. T., de Folter, J., Rosas-Bertolini, R., Reits, E. A. J., Hoebe, R. A., & Krawczyk, P. M. (2026). BIOMERO 2.0: End-to-end FAIR infrastructure for bioimaging data import, analysis, and provenance. *Journal of Microscopy*. https://doi.org/10.1111/jmi.70114
+
+GitHub's "Cite this repository" button uses `CITATION.cff <CITATION.cff>`_.
+
 Design Details
 ==============
 
