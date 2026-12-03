@@ -9,10 +9,12 @@ message: >-
   the BIOMERO 2.0 article from references
 type: software
 authors:
-  - given-names: D.P.W.
+  - given-names: Douglas P.W.
     family-names: Russell
-  - given-names: T.T.
+  - given-names: Torec Tom
     family-names: Luik
+    affiliation: Amsterdam UMC
+    orcid: 'https://orcid.org/0009-0007-9361-0586'
 identifiers:
   - type: doi
     value: 10.1101/109199
@@ -73,3 +75,5 @@ references:
     month: 5
     doi: 10.1111/jmi.70114
     url: 'https://doi.org/10.1111/jmi.70114'
+    publisher:
+      name: Wiley
