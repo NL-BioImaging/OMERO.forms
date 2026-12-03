@@ -1,0 +1,75 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: OMERO.forms
+message: >-
+  If you use this software, please cite the original article
+  from preferred-citation and, for the NL-BIOMERO additions,
+  the BIOMERO 2.0 article from references
+type: software
+authors:
+  - given-names: D.P.W.
+    family-names: Russell
+  - given-names: T.T.
+    family-names: Luik
+identifiers:
+  - type: doi
+    value: 10.1101/109199
+    description: Original publication on bioRxiv
+repository-code: 'https://github.com/NL-BioImaging/OMERO.forms'
+repository-artifact: 'https://pypi.org/project/omero-forms/'
+abstract: >-
+  OMERO.forms is an extension to OMERO.web to enhance
+  metadata input and provide provenance. Forms are designed
+  in JSON Schema and assigned to groups; users populate them
+  for container objects such as a Dataset or Screen. The
+  history of both the form and the data entered into it is
+  recorded immutably, and the entered metadata is reduced to
+  an OMERO MapAnnotation attached to the object.
+keywords:
+  - omero
+  - omero.web
+  - forms
+  - provenance
+  - history
+license: AGPL-3.0
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Russell
+      given-names: Douglas P.W.
+    - family-names: Sorger
+      given-names: Peter K.
+  title: 'Maintaining the provenance of microscopy metadata using OMERO.forms software'
+  journal: bioRxiv
+  year: 2017
+  month: 2
+  doi: 10.1101/109199
+  url: 'https://doi.org/10.1101/109199'
+references:
+  - type: article
+    authors:
+      - family-names: Luik
+        given-names: Torec T.
+        orcid: 'https://orcid.org/0009-0007-9361-0586'
+      - family-names: de Folter
+        given-names: Joost
+        orcid: 'https://orcid.org/0000-0001-9704-2925'
+      - family-names: Rosas-Bertolini
+        given-names: Rodrigo
+      - family-names: Reits
+        given-names: Eric A.J.
+        orcid: 'https://orcid.org/0000-0003-2258-5639'
+      - family-names: Hoebe
+        given-names: Ron A.
+        orcid: 'https://orcid.org/0000-0002-1553-4342'
+      - family-names: Krawczyk
+        given-names: Przemek M.
+        orcid: 'https://orcid.org/0000-0002-2932-7782'
+    title: 'BIOMERO 2.0: End-to-end FAIR infrastructure for bioimaging data import, analysis, and provenance'
+    journal: Journal of Microscopy
+    year: 2026
+    month: 5
+    doi: 10.1111/jmi.70114
+    url: 'https://doi.org/10.1111/jmi.70114'
